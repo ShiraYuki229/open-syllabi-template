@@ -1,0 +1,28 @@
+% Minimal syllabus layout. Placeholders are filled by tools/generate_syllabus.py
+% (use syllabus_standard.tex for the full set of placeholders).
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+
+\begin{document}
+\section*{{{COURSE_CODE}} --- {{COURSE_TITLE}}}
+
+\begin{description}[style=nextline,leftmargin=3.2cm,labelwidth=3cm]
+  \item[Program] {{PROGRAM}}
+  \item[Curriculum year] {{CURRICULUM_YEAR}}
+  \item[Prerequisite] {{PREREQUISITE}}
+  \item[Prepared by] {{PREPARED_BY}}
+  \item[Approved by] {{APPROVED_BY}}
+\end{description}
+
+\section*{Course description}
+{{DESCRIPTION}}
+
+\section*{Course outcomes}
+\begin{enumerate}[leftmargin=*]
+{{OUTCOMES_ITEMS}}
+\end{enumerate}
+\end{document}

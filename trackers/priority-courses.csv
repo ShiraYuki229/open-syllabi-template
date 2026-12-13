@@ -1,0 +1,8 @@
+﻿Code,Title,Program,Curriculum Year,Year Level,Term,Slot Due,Slot Status,Status,Notes
+ENG101,INTRODUCTION TO ENGINEERING PRACTICE,BSENG,2025,1,1,A.Y. 2025-2026 Term 1,due,generated,Example row. Becomes generated once an active syllabus exists.
+ENG110L,ENGINEERING LABORATORY 1,BSENG,2025,1,2,A.Y. 2025-2026 Term 2,due,generated,Example row with deliberate gaps (outcome 3 and modules 2-3); the generated syllabus shows TBD.
+MFG110,INTRODUCTION TO MANUFACTURING SYSTEMS,BSMFG,2025,1,1,A.Y. 2025-2026 Term 1,due,generated,Example row.
+ENG102,ENGINEERING GRAPHICS,BSENG,2025,1,2,A.Y. 2025-2026 Term 2,due,needs_content,Example hold: seeded from the curriculum; narrative still missing.
+MFG120,MANUFACTURING PROCESSES,BSMFG,2025,1,2,A.Y. 2025-2026 Term 2,due,needs_content,Example hold: no archived syllabus yet.
+ENG210,THERMOFLUIDS FUNDAMENTALS,BSENG,2025,2,2,A.Y. 2026-2027 Term 2,not_yet_due,not_yet_offered,Example hold: preserved by update_priority.py.
+ENG301,SYSTEMS MODELING AND SIMULATION,BSENG,2026,3,1,A.Y. 2028-2029 Term 1,not_yet_due,getting_from_faculty,Example hold: waiting on the preparer.

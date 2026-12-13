@@ -1,0 +1,19 @@
+{
+  "institution_name": "Example University",
+  "academic_year_label": "A.Y. 2026-2027",
+  "term_system": "Quarter",
+  "default_curriculum_year": 2025,
+  "care_taker": "ENG",
+  "hours_per_lecture_unit": 1.5,
+  "lab_multiplier": 3,
+  "module_weeks": [
+    4,
+    4,
+    3
+  ],
+  "approved_by": "Prof. Pat Example",
+  "clock": {
+    "academic_year_start": 2026,
+    "term": 1
+  }
+}

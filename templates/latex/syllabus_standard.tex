@@ -1,0 +1,55 @@
+% Standard syllabus template. Placeholders are filled by tools/generate_syllabus.py
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{enumitem}
+
+\begin{document}
+
+\begin{center}
+  {\Large\textbf{{{INSTITUTION}}}}\\[0.4em]
+  {\LARGE\textbf{COURSE SYLLABUS}}\\[0.3em]
+  {\small {{ACADEMIC_YEAR}} \quad $\bullet$ \quad {{TERM_SYSTEM}} system}
+\end{center}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\section*{Course information}
+\begin{description}[style=nextline,leftmargin=3.4cm,labelwidth=3.2cm,font=\bfseries]
+  \item[Course code] {{COURSE_CODE}}
+  \item[Course title] {{COURSE_TITLE}}
+  \item[Program] {{PROGRAM}}
+  \item[Curriculum year] {{CURRICULUM_YEAR}}
+  \item[Prerequisite] {{PREREQUISITE}}
+  \item[Co-requisite] {{CO_REQUISITE}}
+  \item[Credit] {{CREDIT_LINE}}
+  \item[Prepared by] {{PREPARED_BY}}
+  \item[Approved by] {{APPROVED_BY}}
+\end{description}
+
+\section*{Course description}
+{{DESCRIPTION}}
+
+\section*{Course outcomes}
+After completing the course, the student must be able to:
+\begin{enumerate}[leftmargin=*]
+{{OUTCOMES_ITEMS}}
+\end{enumerate}
+
+\section*{Modular design}
+\begin{tabular}{@{}p{1.4cm}p{7.6cm}ccc@{}}
+\toprule
+\textbf{Module} & \textbf{Title} & \textbf{Lec hrs} & \textbf{Lab hrs} & \textbf{Weeks} \\
+\midrule
+{{MODULE_ROWS}}
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\noindent\rule{\textwidth}{0.4pt}\\[0.3em]
+{\small\textit{Generated from registry extracts. Gap tags remain authoritative for field trust.}}
+
+\end{document}

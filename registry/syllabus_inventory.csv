@@ -1,0 +1,6 @@
+﻿inventory_id,relative_path,file_name,format,program_guess,code_guess,title_guess,cohort_folder,status,managed_path,notes,last_reviewed,content_hash
+INV-000001,archive/BSENG/ENG101_Syllabus.md,ENG101_Syllabus.md,md,BSENG,ENG101,,BSENG,active,active/BSENG/2025/ENG101__INV-000001.md,,2026-12-13,
+INV-000002,archive/BSENG/ENG110L_Syllabus.md,ENG110L_Syllabus.md,md,BSENG,ENG110L,,BSENG,active,active/BSENG/2025/ENG110L__INV-000002.md,,2026-12-13,
+INV-000003,archive/BSMFG/MFG110_Syllabus.md,MFG110_Syllabus.md,md,BSMFG,MFG110,,BSMFG,active,active/BSMFG/2025/MFG110__INV-000003.md,,2026-12-13,
+INV-000004,seed/BSENG/2025/ENG102,ENG102,seed,BSENG,ENG102,Engineering Graphics,curriculum-seed,extracted,,seeded from curriculum,2026-12-13,
+INV-000005,seed/BSENG/2026/ENG101,ENG101,seed,BSENG,ENG101,Introduction To Engineering Practice,curriculum-seed,active,active/BSENG/2026/ENG101__INV-000005.md,seeded from curriculum,2026-12-13,
